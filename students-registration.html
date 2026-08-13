@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+  </head>
+  <body>
+    <label for="name">Name :</label
+    ><input type="text" id="name" placeholder="Enter Name" required />
+    <br /><br />
+    <label for="email">Email :</label
+    ><input type="email" placeholder="Enter Email" id="email" required />
+    <br /><br />
+    <label for="age">Age :</label
+    ><input type="number" placeholder="Enter Age" id="age" required />
+    <br /><br />
+    <label for="phone">Phone No :</label
+    ><input type="tel" placeholder="Enter phone" id="phone" required />
+    <br /><br />
+    <button onclick="registerFun()">Register</button>
+
+    <p id="name1"></p>
+    <p id="email1"></p>
+    <p id="phone1"></p>
+    <p id="age1"></p>
+
+    <script>
+      function registerFun() {
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let phone = document.getElementById("phone").value.trim();
+        let age = document.getElementById("age").value.trim();
+
+        if (name === "" || email === "" || phone === "" || age === "") {
+          alert("Please Enter valid details.");
+        } else {
+          document.getElementById("name1").innerHTML = "Name : " + name;
+          document.getElementById("email1").innerHTML = "Email Id : " + email;
+          document.getElementById("phone1").innerHTML = "Phone No : " + phone;
+          document.getElementById("age1").innerHTML = "Age : " + age;
+        }
+      }
+    </script>
+  </body>
+</html>
